@@ -1,0 +1,168 @@
+
+
+/* Hero Section */
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(
+    135deg,
+    #eff6ff 0%,
+    #ffffff 50%,
+    #dbeafe 100%
+  );
+}
+
+/* Hero Content */
+
+.hero-content {
+  max-width: 850px;
+  width: 100%;
+}
+
+/* Hero Tag */
+
+.hero-tag {
+  display: inline-block;
+  padding: 9px 18px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* Main Heading */
+
+.hero h1 {
+  font-size: 58px;
+  font-weight: 800;
+  margin-bottom: 15px;
+  color: #0f172a;
+  letter-spacing: -2px;
+  line-height: 1.15;
+}
+
+.hero h1 span {
+  color: #2563eb;
+}
+
+.hero h2 {
+  font-size: 26px;
+  color: #334155;
+  margin-bottom: 15px;
+}
+
+/* Description */
+
+.hero p {
+  font-size: 17px;
+  color: #64748b;
+  max-width: 600px;
+  line-height: 1.8;
+  margin: 0 auto 28px;
+}
+
+/* Buttons */
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.hero-btn,
+.hero-secondary-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 9px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.hero-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.hero-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.2);
+}
+
+.hero-secondary-btn {
+  background: white;
+  color: #2563eb;
+  border: 1px solid #bfdbfe;
+}
+
+.hero-secondary-btn:hover {
+  background: #eff6ff;
+  transform: translateY(-3px);
+}
+
+/* Features */
+
+.hero-features {
+  display: flex;
+  justify-content: center;
+  gap: 65px;
+  margin-top: 65px;
+  flex-wrap: wrap;
+}
+
+.hero-features div {
+  min-width: 130px;
+}
+
+.hero-features h3 {
+  color: #2563eb;
+  font-size: 25px;
+  margin-bottom: 6px;
+}
+
+.hero-features p {
+  font-size: 14px;
+  margin: 0;
+  color: #475569;
+  font-weight: 600;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 80vh;
+    padding: 45px 18px;
+  }
+
+  .hero h1 {
+    font-size: 37px;
+    letter-spacing: -1px;
+  }
+
+  .hero h2 {
+    font-size: 21px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .hero-features {
+    gap: 25px;
+    margin-top: 45px;
+  }
+
+  .hero-features div {
+    min-width: 100px;
+  }
+}
