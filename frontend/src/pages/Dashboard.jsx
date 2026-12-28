@@ -32,7 +32,7 @@ function Dashboard() {
       setError("");
 
       const response = await fetch(
-        "http://localhost:5000/api/complaints",
+        "https://civicfix-backend-56vr.onrender.com/api/complaints",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -73,7 +73,7 @@ function Dashboard() {
       setError("");
 
       const response = await fetch(
-        `http://localhost:5000/api/complaints/${id}`,
+        `https://civicfix-backend-56vr.onrender.com/api/complaints/${id}`,
         {
           method: "PUT",
           headers: {
@@ -118,7 +118,7 @@ function Dashboard() {
       setError("");
 
       const response = await fetch(
-        `http://localhost:5000/api/complaints/${id}`,
+        `https://civicfix-backend-56vr.onrender.com/api/complaints/${id}`,
         {
           method: "DELETE",
           headers: {

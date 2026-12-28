@@ -89,7 +89,7 @@ function ReportIssue() {
       setMessage("");
 
       const response = await fetch(
-        "http://localhost:5000/api/complaints",
+        "https://civicfix-backend-56vr.onrender.com/api/complaints",
         {
           method: "POST",
           headers: {
