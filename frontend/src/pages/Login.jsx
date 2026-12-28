@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import "./Page.css";
+import "./page.css";
 
 function Login() {
   const [email, setEmail] = useState("");

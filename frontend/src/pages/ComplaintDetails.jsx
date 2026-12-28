@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 import { useParams, Link, useNavigate } from "react-router-dom";
-import "./Page.css";
+import "./page.css";
 
 function ComplaintDetails() {
   const { id } = useParams();
