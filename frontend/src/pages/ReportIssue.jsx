@@ -2,7 +2,7 @@
 
 import { useState, useRef } from "react";
 import { useNavigate } from "react-router-dom";
-import "./Page.css";
+import "./page.css";
 
 function ReportIssue() {
   const [title, setTitle] = useState("");
